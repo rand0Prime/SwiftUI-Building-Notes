@@ -14,6 +14,8 @@ Alons-y! */
 
 [Alerts, message:](#alerts-message)
 
+[.onAppear](#onappear)
+
 [Background (.background, .ultraThinMaterial)](#background-background-ultrathinmaterial)
 
 [Bundle](#bundle)
@@ -86,6 +88,8 @@ Alons-y! */
 
 [VStack](#vstack)
 
+[withAnimation](#withanimation)
+
 [ZStack](#zstack)
 
 
@@ -94,6 +98,15 @@ Alons-y! */
 
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/cf0109abea7edd90d55fb4855f7c299d44304f48/Project%202%2C%20Day%201%20(5).swift#L19-L43
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/14e785c2812b88b94ac51bd8394eaa5d68d9fd06/SwiftUI%20Practice%20Problems/Dice%20Rolls%20and%20Stat%20Checks.swift#L128-L130
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L47-L52
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L135-L140
+
+
+# .onAppear
+[back to top](#table-of-contents)
+
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L45
+
 
 
 # Background (.background, .ultraThinMaterial)
@@ -108,6 +121,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/e0b64e51c9befc7cff891d
 [back to top](#table-of-contents)
 
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/52bbbcc32df79d198843f9709a4dd8b2b1778420/Project%205%20-%20WordScramble/Project%205%2C%20Day%201(2).swift#L23-L31
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L93-L103
 
 
 # Button (buttonStyle, tint, action:, } label {, .destructive, Label, .cancel)
@@ -181,6 +195,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/0e52fc6db42dcc9d0ac297
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb090097d1aa20f220d3/Project%201%2C%20Day%202%20(1).swift#L77-L83
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb090097d1aa20f220d3/Project%201%2C%20Day%202%20(1).swift#L95-L101
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/7934c97b7ecde295b2ce14eb2d2990c4117bcd9a/Project%202%2C%20Day%201.swift#L30-L33
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L35-L40
 
 
 # .foregroundStyle
@@ -259,6 +274,8 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/52bbbcc32df79d198843f9
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/52bbbcc32df79d198843f9709a4dd8b2b1778420/Project%205%20-%20WordScramble/Project%205%2C%20Day%201(1).swift#L44
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/52bbbcc32df79d198843f9709a4dd8b2b1778420/Project%205%20-%20WordScramble/Project%205%2C%20Day%201(1).swift#L46-L50
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/52bbbcc32df79d198843f9709a4dd8b2b1778420/Project%205%20-%20WordScramble/Project%205%2C%20Day%201(1).swift#L52-L56
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L44
+
 
 
 # Modifier Extensions
@@ -281,11 +298,13 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/0e52fc6db42dcc9d0ac297
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb090097d1aa20f220d3/Project%201%2C%20Day%202%20(1).swift#L49-L51
 
 
+
 # navigationTitle (and DisplayMode)
 [back to top](#table-of-contents)
 
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/0e52fc6db42dcc9d0ac297cf91ab7833fbc82020/Project%201%2C%20Day%201%20(1).swift#L45-L50
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb090097d1aa20f220d3/Project%201%2C%20Day%202%20(1).swift#L110-L112
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L43
 
 
 # .padding
@@ -322,6 +341,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/0e52fc6db42dcc9d0ac297
 
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/0e52fc6db42dcc9d0ac297cf91ab7833fbc82020/Project%201%2C%20Day%201%20(1).swift#L25-L26
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb090097d1aa20f220d3/Project%201%2C%20Day%202%20(1).swift#L90-L92
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L27-L38
 
 
 # Spacer
@@ -351,6 +371,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/52bbbcc32df79d198843f9
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/52bbbcc32df79d198843f9709a4dd8b2b1778420/Project%205%20-%20WordScramble/Project%205%2C%20Day%201(3).swift#L30-L39
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/52bbbcc32df79d198843f9709a4dd8b2b1778420/Project%205%20-%20WordScramble/Project%205%2C%20Day%201(3).swift#L41-L48
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/52bbbcc32df79d198843f9709a4dd8b2b1778420/Project%205%20-%20WordScramble/Project%205%2C%20Day%201(3).swift#L51-L67
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L57-L59
 
 
 
@@ -374,6 +395,8 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/e0b64e51c9befc7cff891d
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/e0b64e51c9befc7cff891d2b314d4c16672489dc/Project%202%2C%20Day%202.swift#L98-L99
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/975c2615bd8e09c63e67a2dc0280064404b7ab8d/SwiftUI%20Practice%20Problems/Character%20Creator.swift#L64
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/14e785c2812b88b94ac51bd8394eaa5d68d9fd06/SwiftUI%20Practice%20Problems/Dice%20Rolls%20and%20Stat%20Checks.swift#L78-L82
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L28-L30
+
 
 
 # .toolbar
@@ -409,7 +432,11 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/f5a228d8249b64b356e37c
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/f5a228d8249b64b356e37c1b4f3c4cbfc9d0b0b8/SwiftUI%20Practice%20Problems/Character%20Sheet.swift#L44-L51
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/daf270a5cddfb4b37dee1484bde591663585d09e/SwiftUI%20Practice%20Problems/Rest%20Mechanic.swift#L19-L34
 
+
+# withAnimation
 [back to top](#table-of-contents)
+
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L85-L89
 
 
 # ZStack
