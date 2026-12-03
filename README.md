@@ -98,7 +98,7 @@ Alons-y! */
 
 [ZStack](#zstack)
 
-# Alerts
+# Animations
 [back to top](#table-of-contents)
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L12-L13
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L21-L24
