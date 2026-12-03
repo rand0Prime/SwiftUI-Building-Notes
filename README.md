@@ -16,6 +16,8 @@ Alons-y! */
 
 [.onAppear](#onappear)
 
+[Arrays](#arrays)
+
 [Background (.background, .ultraThinMaterial)](#background-background-ultrathinmaterial)
 
 [Bundle](#bundle)
@@ -60,6 +62,8 @@ Alons-y! */
 
 [navigationTitle (and DisplayMode)](#navigationtitle-and-displaymode)
 
+[.onSubmit](#onsubmit)
+
 [.padding](#padding)
 
 [Preview](#preview)
@@ -100,6 +104,16 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/cf0109abea7edd90d55fb4
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/14e785c2812b88b94ac51bd8394eaa5d68d9fd06/SwiftUI%20Practice%20Problems/Dice%20Rolls%20and%20Stat%20Checks.swift#L128-L130
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L47-L52
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L135-L140
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/b27022910f6f6e2421a9c67e2dbab4fd52510786/SwiftUI%20Practice%20Problems/Tavern%20Bounty%20Board.swift#L110-L112
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/b27022910f6f6e2421a9c67e2dbab4fd52510786/SwiftUI%20Practice%20Problems/Tavern%20Bounty%20Board.swift#L237-L241
+
+
+# Arrays 
+[back to top](#table-of-contents)
+
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/b27022910f6f6e2421a9c67e2dbab4fd52510786/SwiftUI%20Practice%20Problems/Tavern%20Bounty%20Board.swift#L133-L137
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/b27022910f6f6e2421a9c67e2dbab4fd52510786/SwiftUI%20Practice%20Problems/Tavern%20Bounty%20Board.swift#L96-L98
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/b27022910f6f6e2421a9c67e2dbab4fd52510786/SwiftUI%20Practice%20Problems/Tavern%20Bounty%20Board.swift#L116-L117
 
 
 # .onAppear
@@ -196,6 +210,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb090097d1aa20f220d3/Project%201%2C%20Day%202%20(1).swift#L95-L101
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/7934c97b7ecde295b2ce14eb2d2990c4117bcd9a/Project%202%2C%20Day%201.swift#L30-L33
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L35-L40
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/b27022910f6f6e2421a9c67e2dbab4fd52510786/SwiftUI%20Practice%20Problems/Tavern%20Bounty%20Board.swift#L161-L176
 
 
 # .foregroundStyle
@@ -306,6 +321,11 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/0e52fc6db42dcc9d0ac297
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb090097d1aa20f220d3/Project%201%2C%20Day%202%20(1).swift#L110-L112
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L43
 
+# .onSubmit 
+[back to top](#table-of-contents)
+
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/b27022910f6f6e2421a9c67e2dbab4fd52510786/SwiftUI%20Practice%20Problems/Tavern%20Bounty%20Board.swift#L207-L208
+
 
 # .padding
 [back to top](#table-of-contents)
@@ -405,6 +425,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff1127
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb090097d1aa20f220d3/Project%201%2C%20Day%202%20(1).swift#L113-L120
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/7934c97b7ecde295b2ce14eb2d2990c4117bcd9a/Project%202%2C%20Day%201.swift#L58-L64
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/7ecc3153b56944b219e33a0f0a947d111e3dfb00/Project%204%20-%20BetterRest/Project%204%2C%20Day%202(functional%20app).swift#L64-L66
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/d509a09c9608d341972218097e9ece0dbce567f9/Project%205%20-%20WordScramble/WordScramble%20challenge%20answers.swift#L63-L65
 
 # VStack
 [back to top](#table-of-contents)
@@ -437,6 +458,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/daf270a5cddfb4b37dee14
 [back to top](#table-of-contents)
 
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L85-L89
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/b27022910f6f6e2421a9c67e2dbab4fd52510786/SwiftUI%20Practice%20Problems/Tavern%20Bounty%20Board.swift#L114-L121
 
 
 # ZStack
