@@ -12,6 +12,8 @@ Alons-y! */
 
 # Table of Contents
 
+[Animations](#animations)
+
 [Alerts, message:](#alerts-message)
 
 [.onAppear](#onappear)
@@ -95,6 +97,22 @@ Alons-y! */
 [withAnimation](#withanimation)
 
 [ZStack](#zstack)
+
+# Animations
+[back to top](#table-of-contents)
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L12-L13
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L21-L24
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L30-L32
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L34-L38
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L40-L45
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L57-L59
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L71-L74
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L85-L86
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L88-L97
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(1).swift#L109-L128
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(2).swift#L19-L27
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(3).swift#L19-L25
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(3).swift#L31-L38
 
 
 # Alerts, message: 
