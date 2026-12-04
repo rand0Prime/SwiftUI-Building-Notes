@@ -44,6 +44,8 @@ Alons-y! */
 
 [.frame](#frame)
 
+[Gestures](#gestures)
+
 [Gradients (Linear, stops:, radial, angular/conical](#gradients-linear-stops-radial-angularconical)
 
 [HStack](#hstack)
@@ -90,6 +92,8 @@ Alons-y! */
 
 [.toolbar](#toolbar)
 
+[Transitions](#transitions)
+
 [Views and View Modifiers (custom modifiers, view extensions)](#views-and-view-modifiers-custom-modifiers-view-extensions)
 
 [VStack](#vstack)
@@ -113,6 +117,13 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(2).swift#L19-L27
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(3).swift#L19-L25
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/a329c10017db47ec5835c3c04045aaa6ea248486/Project%206%20-%20Animations/Project%206%2C%20Day%201(3).swift#L31-L38
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(1).swift#L32-L35
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(1).swift#L44-L48
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(1).swift#L50-L51
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(1).swift#L60-L62
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(1).swift#L64-L65
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(2).swift#L53-L58
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(2).swift#L72-L74
 
 
 # Alerts, message: 
@@ -147,6 +158,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff1127
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/1ec5f3a43f2a11266aad747c485ac522b705330f/Project%202%2C%20Day%201%20(2).swift#L39-L46
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/92470093421930ccfa7e7c8d7787240c6f0b1f13/Project%202%2C%20Day%201%20(3).swift#L50-L52
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/e0b64e51c9befc7cff891d2b314d4c16672489dc/Project%202%2C%20Day%202.swift#L86-L87
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(1).swift#L25-L26
 
 
 # Bundle 
@@ -229,6 +241,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/7934c97b7ecde295b2ce14eb2d2990c4117bcd9a/Project%202%2C%20Day%201.swift#L30-L33
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/116d11ecfe42743cff11277dc2923993cd135f62/Project%205%20-%20WordScramble/WordScramble%20project%20code.swift#L35-L40
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/b27022910f6f6e2421a9c67e2dbab4fd52510786/SwiftUI%20Practice%20Problems/Tavern%20Bounty%20Board.swift#L161-L176
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(2).swift#L65-L70
 
 
 # .foregroundStyle
@@ -255,6 +268,16 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/841a42c318dc11254629ec
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/e0b64e51c9befc7cff891d2b314d4c16672489dc/Project%202%2C%20Day%202.swift#L82-L83
 
 
+# Gestures
+[back to top](#table-of-contents)
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(2).swift#L16-L18
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(2).swift#L32-L35
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(2).swift#L37-L44
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(2).swift#L50-L59
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(4).swift#L62-L66
+
+
+
 # Gradients (Linear, stops:, radial, angular/conical
 [back to top](#table-of-contents)
 
@@ -264,6 +287,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/97deff25c32c96f12352b8
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/97deff25c32c96f12352b818369b18afef74c195/Project%202%2C%20Day%201%20(3).swift#L42-L45
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/841a42c318dc11254629ec073690417611b62299/Project%202%2C%20Day%201%20(4).swift#L99-L100
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/e0b64e51c9befc7cff891d2b314d4c16672489dc/Project%202%2C%20Day%202.swift#L27-L35
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(2).swift#L26-L30
 
 
 # HStack
@@ -285,6 +309,7 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/841a42c318dc11254629ec
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/841a42c318dc11254629ec073690417611b62299/Project%202%2C%20Day%201%20(4).swift#L74-L80
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/e0b64e51c9befc7cff891d2b314d4c16672489dc/Project%202%2C%20Day%202.swift#L73-L78
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/e0b64e51c9befc7cff891d2b314d4c16672489dc/Project%202%2C%20Day%202.swift#L88-L89
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(1).swift#L29-L30
 
 
 # Inflect (String plurality)
@@ -444,6 +469,17 @@ https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/4a10684a82ee68f2e1ebbb
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/7934c97b7ecde295b2ce14eb2d2990c4117bcd9a/Project%202%2C%20Day%201.swift#L58-L64
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/7ecc3153b56944b219e33a0f0a947d111e3dfb00/Project%204%20-%20BetterRest/Project%204%2C%20Day%202(functional%20app).swift#L64-L66
 https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/d509a09c9608d341972218097e9ece0dbce567f9/Project%205%20-%20WordScramble/WordScramble%20challenge%20answers.swift#L63-L65
+
+
+# Transitions
+[back to top](#table-of-contents)
+
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(3).swift#L35-L38
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(4).swift#L14-L28
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(4).swift#L30-L40
+https://github.com/rand0Prime/SwiftUI-Building-Notes/blob/3581b1eb85cb8b0d6300931a49e0ff84014913e1/Project%206%20-%20Animations/Project%206%2C%20Day%202(4).swift#L55-L60
+
+
 
 # VStack
 [back to top](#table-of-contents)
